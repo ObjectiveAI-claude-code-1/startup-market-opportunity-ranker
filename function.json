@@ -1,6 +1,6 @@
 {
   "type": "vector.function",
-  "description": "Compares multiple startup ideas head-to-head on market potential, producing a relative ranking. Evaluates TAM (total addressable market), SAM (serviceable addressable market), market growth trajectory, market timing, customer pain intensity, and willingness to pay. Returns a vector of scores (one per item) summing to ~1, where higher scores indicate stronger relative market opportunity.",
+  "description": "Compares startup ideas head-to-head on market potential. Evaluates TAM, SAM, market growth, timing, customer pain, and willingness to pay. Returns scores summing to ~1 indicating relative market opportunity.",
   "input_schema": {
     "type": "object",
     "description": "Input for the startup market opportunity ranker. Contains an array of startup ideas to compare head-to-head on market potential.",
